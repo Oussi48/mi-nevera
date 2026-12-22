@@ -1,6 +1,6 @@
 // Guarda la app en el móvil para que abra sin conexión.
 // Sirve lo guardado al momento y descarga la versión nueva en segundo plano.
-const PRE = 'nevera-', VERSION = PRE + 'v1';
+const PRE = 'nevera-', VERSION = PRE + 'v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './figtree.woff2', './gabarito.woff2'];
 
 self.addEventListener('install', e => {
